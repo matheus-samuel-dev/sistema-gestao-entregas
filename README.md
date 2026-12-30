@@ -2,6 +2,10 @@
 
 Plataforma full stack para planejamento, execução e acompanhamento de entregas. O LogiTrack reúne pedidos, alocação de frota, rotas, ocorrências, comunicação operacional, indicadores e rastreamento público em uma experiência web responsiva, construída para demonstrar práticas próximas às de um produto SaaS.
 
+**[Testar o LogiTrack no navegador](https://matheus-samuel-projetos.supertarragon256.chatgpt.site/logitrack/)** · [Todas as demonstrações](https://matheus-samuel-projetos.supertarragon256.chatgpt.site/)
+
+Acompanhe uma entrega no mapa, registre uma ocorrência ou reagende um pedido. A demonstração usa dados fictícios e funciona no navegador, sem cadastro. Para testar a API e o banco de dados, execute o projeto localmente.
+
 > O perfil `demo` inclui credenciais e dados fictícios para avaliação local. Ele não deve ser habilitado em produção.
 
 ## Visão do produto
@@ -226,6 +230,8 @@ npm run dev
 Abra <http://localhost:5173>. O servidor Vite encaminha `/api` para `http://localhost:8080`. Para outro endereço de API, defina `VITE_API_URL` antes do build ou da execução.
 
 ## Ambiente de demonstração
+
+Os dados a seguir são para a execução local. Para acessar a demonstração pública, use o link no início deste arquivo.
 
 Com `SPRING_PROFILES_ACTIVE=demo`, os seeds idempotentes criam dados operacionais e a conta:
 
